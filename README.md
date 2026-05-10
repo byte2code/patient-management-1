@@ -5,9 +5,9 @@ Spring Boot REST API for managing patients, doctors, and addresses.
 ## Features
 
 - CRUD operations for patients, doctors, and addresses
+- Repository, service, and controller test coverage
 - MySQL-backed application runtime
-- H2-backed repository and service tests
-- Spring Data JPA persistence
+- H2-backed test profile
 
 ## Endpoints
 

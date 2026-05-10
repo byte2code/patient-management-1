@@ -35,10 +35,12 @@ public class PatientRepositoryTests {
         address.setState("State");
         address.setZipCode("12345");
         Address savedAddress = addressRepository.save(address);
+
         Doctor doctor = new Doctor();
         doctor.setName("Dr. Smith");
         doctor.setSpecialty("Cardiology");
         Doctor savedDoctor = doctorRepository.save(doctor);
+
         Patient patientToCreate = new Patient();
         patientToCreate.setName("John Doe");
         patientToCreate.setAddress(savedAddress);
@@ -57,19 +59,24 @@ public class PatientRepositoryTests {
     void shouldTestCreatePatient() {
         Patient newPatient = new Patient();
         newPatient.setName("Jane Doe");
+
         Address address = new Address();
         address.setStreet("456 Elm St");
         address.setCity("Another City");
         address.setState("Another State");
         address.setZipCode("54321");
         Address savedNewAddress = addressRepository.save(address);
+
         Doctor doctor = new Doctor();
         doctor.setName("Dr. Brown");
         doctor.setSpecialty("Pediatrics");
         Doctor savedNewDoctor = doctorRepository.save(doctor);
+
         newPatient.setAddress(savedNewAddress);
         newPatient.setDoctor(savedNewDoctor);
+
         Patient savedNewPatient = patientRepository.save(newPatient);
+
         Assertions.assertThat(savedNewPatient)
                 .usingRecursiveComparison()
                 .ignoringFields("id")
