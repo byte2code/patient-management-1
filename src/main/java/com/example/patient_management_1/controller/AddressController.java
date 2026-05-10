@@ -9,7 +9,6 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/addresses")
 public class AddressController {
 
-
     @Autowired
     private AddressService addressService;
     @GetMapping("/{id}")

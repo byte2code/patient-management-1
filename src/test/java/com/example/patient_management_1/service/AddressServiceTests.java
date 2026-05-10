@@ -2,6 +2,7 @@ package com.example.patient_management_1.service;
 
 import com.example.patient_management_1.entity.Address;
 import com.example.patient_management_1.repository.AddressRepository;
+import com.example.patient_management_1.service.AddressService;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
